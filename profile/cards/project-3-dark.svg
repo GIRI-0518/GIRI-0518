@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 196" width="630" height="196" role="img" aria-labelledby="t-06ac4ca">
+<title id="t-06ac4ca">Student_record_manager — Modular Python student record manager with JSON storage and unit tests.</title>
+<defs></defs>
+<style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAagABAAAAAADLQAAAZFAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhyCQAZgP1NUQVRMAHQRCAqLWIlMCyoAATYCJAMqBCAFhCYHIAwHG2QKUVRx5iP76oAnIt2DG0LhjJIT2ljroeu0XNiyX81sok/hi4gLcSFeg/+vtc9zX8+f/du9QJgoIHBAoADV/Kqo2YqNBIWaSMcxKGK3MHye9S8dCWGpFFA6ncw0dTLpOrO73+0HceMNPPsGn4STCJb3XRhwJoFHQxwg76bAud2KLnZAq7AqfWsldv7DAuR/Ydn1+7W671ymOyYhEYmkyJBOfDlPi2oTk+kfSqeLaPwRTVdpREojpMRDtxkdDDHq83j8cgQUAACGQzhEhhiRpQAhwNNgFjR7rjMIOokAhgBM2DrIiIb3793EV0D/tEBftGVTiQedQAQYEXnk85HHXMNFrGSnsmwUBIgs4j0ibniO0vsc8VDiQhbCvYZYqr0Ih7g8YibMon4cIE5GtRATsVR83JjB0T4ioZYDJuObhZWAmruQ6EDdxkwGTTy5rNvcou3orEZcxmQRhWjncq220m4hA5YWbQAWqUdrPVhMBxjk45cXJy4cADiDFvXsH3wM9rnabQE6fT0D67KXOABK7TWgQoSOcYd35HkI+BWUhIpFqPAe0GEqAaDlFNstDVZa7AcA0NF4oAgq20aACs9vIaJFQEYW7VgVp/7BAMuxMvDNQ78FwS+aDDqJgE/IpYSGUIyiwvN6AGoA/YbtBwAQAdEiZqiiohC/YDC8Q1N1UZ1vLuqpKiuqKi+LmqJsNKJoU3o8bQvJHvpW5ZqxyxsuN3E+E+62L/O5xacdST1m2b6TbI+XpcPdISg36OkaP+cumJcfnmzL+07JpxlJv1xcBLJTQ9cEyWzVjc1BSCvHN2RYLVeIsLB6NvPCZvG3PoECXnlbH1szI9uKhUJfGVlhrvYLumR3Z/Vqd1TIBEJPbpXbGFk1eaXmXc7xqeWF4HgS74AXu4btxfMM6ywnrp6OMOMFhV1yXiEA+npLmMCmdirYRXDNd9uWqZCNp3upXwHyRsqwVImnYo717X1ExXkhLmZvlEPtROKGm2/39cl0et1MnatIFE87u25YsodSuBuKeV7mnyLJF9rrcpRRRbJf2NNhMsm7u2vPnQ+Mh8aSrE8jTRyhZOFiCSSEnRqOprbXryuEJ8JjiVpAo0wXcfAbtSwbc/qKkVwD3lTtbQXcFzpd5xMZmj8M189Towp1zLKUEhvEO8Yb179Y3XCC/S4yT8gpQ9Moz+QJMn+xIEoI2xUEuw+/Gb8fQyrbgijhvQj8T/kPWerebI4NmDxO4xtzLddIwucXmNk3jPUXTRQRK97ErQgSIZpEBOx2kcdiGaVv6mVUXkOaj2z+c4ENxQXptqp4sY+8EBwxzcuTEokgH/segk/zT28/sL4FHc28ZHTbjcEDNluk4khQOPOlGVFeWA+UKWpEi1hxao0bSgmKkAJi/cg+Bu1Lt3YRi9q7/K57wx1c6dA/XXls5nRi/NbZx+KPzQoTE2WZF+Bav8Asz5rcDrOPKiYYIYmJ4X0LEQU7neQRIaMMNxlil0Ckha7J9Q2gEyWsc4ObxDSG1sU3EWdAev0Ms+CJBZnojtHl7Oa1C2IGQW3iKMh7ohHX4L3svQ+fPvwZ+9kggd/Hgp0u5ixPh4WQWIbAVnFICNPneaBssN+yQNOQaW9ZeD2x+Lo/nF16NxfmxDnaI1Y//JtV+O67RXilW4D62yZ70nHaccKCmQYrY8FwI37VbWnGJ+PGq4I56uU21VHry5nw/I+bT6FaU8DFueLvokWf3PpsfsDcuac1DqOhZD4zmTqgYzD7A7H6D1zZnl5ent7m9iZ4AQACbGx0l/ufZ4on/ydb3CfAq4dnJYBXL+//+Wfy0IKtcV+IGANA8MknbOWEbJDdAgh/P9lK4uRkyODvsiK4kNJ2OKhe07888MPAPUBAhTuR5RJiEnSbUSAtJivKB27hveYQDT5wGFluORxj3eCI6EI5MtQh7TEdlgsICqhaEVMkVTwk9plZQjewWFVZVoUNL6uEkRNBYxzL49nReAacLEbFCZeqiqo9BlUlh8JonBOM9lOLMPswKBQZX9QkizOh269kZ6Dc0C8tnH66UVXNedxVPAdDJKJFwQ7QizkgeXFabwEth91Pr46XV8WBcJOSeLUGKcBB7TFmsn/dgX25510P3mCj8BVbt7TgV20oGIDoe40Y+ugEAA==') format('woff2');}
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+.t-main { fill: #FBF3EC; }
+.t-muted { fill: #A98F8B; }
+.t-accent { fill: #E1141A; }
+.t-peak { fill: #FF5A5E; }
+.tile-flip { transform-box: fill-box; transform-origin: center; }
+.sq-pop { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes pcard2{0%,4%{opacity:0;transform:translateY(6px)}16%,89%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(4px)}}
+.pc2{animation:pcard2 12s ease-out infinite;}
+@keyframes pd2_0{0%,0%{opacity:0.2;transform:scale(.6)}8%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd2_0{animation:pd2_0 12s ease-out infinite;}
+@keyframes pd2_1{0%,2.5%{opacity:0.2;transform:scale(.6)}10.5%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd2_1{animation:pd2_1 12s ease-out infinite;}
+@keyframes pd2_2{0%,5%{opacity:0.2;transform:scale(.6)}13%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd2_2{animation:pd2_2 12s ease-out infinite;}
+@keyframes pd2_3{0%,7.5%{opacity:0.2;transform:scale(.6)}15.5%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd2_3{animation:pd2_3 12s ease-out infinite;}
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+]]></style>
+<rect x="0.5" y="0.5" width="629" height="195" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+
+  <g class="pc2">
+    <rect x="30" y="29" width="12" height="12" rx="3" fill="#E1141A"/>
+    <text x="50" y="40" font-size="17" font-weight="700" class="t-main">Student_record_manager</text>
+
+    <circle cx="543" cy="35" r="5" fill="#3572A5"/>
+    <text x="600" y="39" font-size="12.5" font-weight="400" text-anchor="end" class="t-muted">Python</text>
+
+    <line x1="30" y1="58" x2="600" y2="58" stroke="#2E1A1C" stroke-width="1"/>
+
+    <text x="30" y="88" font-size="13.8" font-weight="400" class="t-main">Modular Python student record manager with JSON</text>
+<text x="30" y="112" font-size="13.8" font-weight="400" class="t-main">storage and unit tests.</text>
+
+    <g>
+      <rect x="30" y="152" width="54" height="25" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="57" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">CLI</text>
+      <rect x="92" y="152" width="54" height="25" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="119" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">JSON</text>
+      <rect x="154" y="152" width="59" height="25" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="183.5" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">Tests</text></g>
+    <rect class="sq-pop pd2_0" x="570" y="170" width="7" height="7" rx="1.8" fill="#5A0D12"/><rect class="sq-pop pd2_1" x="580" y="170" width="7" height="7" rx="1.8" fill="#9A1218"/><rect class="sq-pop pd2_2" x="590" y="170" width="7" height="7" rx="1.8" fill="#E1141A"/><rect class="sq-pop pd2_3" x="600" y="170" width="7" height="7" rx="1.8" fill="#FF5A5E"/>
+  </g>
+
+</svg>

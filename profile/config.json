@@ -1,0 +1,156 @@
+{
+  "username": "GIRI-0518",
+  "shortName": "GIRI",
+  "fullName": "GIRIDARAN K",
+  "role": "Full stack developer building web apps and smart tools",
+  "location": "India",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": {
+    "left": 0.21,
+    "top": 0.07,
+    "width": 0.58,
+    "height": 0.58
+  },
+  "about": [
+    {
+      "message": "feat: animated square-grid GitHub profile README",
+      "date": "2026-12-24"
+    },
+    {
+      "message": "build: refining Python student record manager and tests",
+      "date": "2026-12-16"
+    },
+    {
+      "message": "ship: Factory-Twin optimizer and root-cause engine",
+      "date": "2026-09-18"
+    },
+    {
+      "message": "init: first commit on GitHub",
+      "date": "2025-09-18"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "vscode" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "ASCEND",
+      "url": "https://github.com/GIRI-0518/ASCEND",
+      "description": "Full-stack TypeScript web app built with Next.js, Tailwind CSS, and Prisma.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Prisma", "Full Stack"]
+    },
+    {
+      "name": "Factory-Twin",
+      "url": "https://github.com/GIRI-0518/Factory-Twin",
+      "description": "Interactive digital twin dashboard with an optimizer and root-cause engine.",
+      "language": "JavaScript",
+      "tags": ["Simulation", "Optimizer", "Web App"]
+    },
+    {
+      "name": "Student_record_manager",
+      "url": "https://github.com/GIRI-0518/Student_record_manager",
+      "description": "Modular Python student record manager with JSON storage and unit tests.",
+      "language": "Python",
+      "tags": ["CLI", "JSON", "Tests"]
+    },
+    {
+      "name": "PLAY-LEARN",
+      "url": "https://github.com/GIRI-0518/PLAY-LEARN",
+      "description": "Gamified quiz and learning dashboard designed for quick interactive practice.",
+      "language": "HTML",
+      "tags": ["Education", "Quizzes", "Frontend"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@giri_0518",
+      "url": "https://instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "GIRI-0518",
+      "url": "https://github.com/GIRI-0518",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/giri-0518",
+      "url": "https://linkedin.com/in/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "grikarna@gmail.com",
+      "url": "mailto:grikarna@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": [
+        "#F1E2DD",
+        "#F9DCD7",
+        "#F5B2AA",
+        "#ED7B72",
+        "#E1141A",
+        "#B00D12",
+        "#7D070B",
+        "#4A0407"
+      ]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": [
+        "#24100F",
+        "#44090D",
+        "#6B0E13",
+        "#9A1218",
+        "#C9161C",
+        "#E1141A",
+        "#F65256",
+        "#FF9B9D"
+      ]
+    }
+  },
+  "languageColors": {
+    "TypeScript": "#3178C6",
+    "JavaScript": "#F1E05A",
+    "Python": "#3572A5",
+    "HTML": "#E34C26",
+    "CSS": "#663399",
+    "Shell": "#89E051",
+    "C": "#555555",
+    "C++": "#F34B7D",
+    "Java": "#B07219",
+    "Go": "#00ADD8",
+    "Rust": "#DEA584",
+    "JSON": "#9A0B10"
+  }
+}

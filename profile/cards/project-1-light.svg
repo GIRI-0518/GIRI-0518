@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 196" width="630" height="196" role="img" aria-labelledby="t-8aa3027">
+<title id="t-8aa3027">ASCEND — Full-stack TypeScript web app built with Next.js, Tailwind CSS, and Prisma.</title>
+<defs></defs>
+<style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAO8ABAAAAAAB0AAAANgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAVBEICoNYgxILEgABNgIkAxIEIAWEJgcgDAcbzgXIrgbsBnmrmpoAryCVrUOH8KLzvzBexMP/L3P3vZnM+TuZ9E4ritU0BQ5F9wiF3dgoqgYjajG2SxQOl/KDXu/LpUxqHJ0cqPSf8AVt9VTPncxJGMaOnUVUu21KXjXjMA1Ess4kvRit5MbJwjui/gc4h52zt/n/czbdcYleHyc+49l52/Cy2Wx3pwUU+UWBRQEGGO0lFmmOabvz2KJILS4kshZLcnm6QAdIITRCoLXsGOSyO5iELWo4+B8EWkdw0Zile1a5rwN2gORanddpDzBE7uQKwFVzO+6CslkBkh6Shh94ZQJ4bl2i/9n/TLUb4nVAnv03kEfyJ9ZtFEKRmEbDIbT7jU19CHBvl9uQncK0DSohYxwgkBBNfoC8DpD/QKLCNFRg2gbngU6RautsXMISXxrCscwpEQXKQshebgwUMA4UPMA3QA1IIYUQlN56h3WTJ/EinscoLJnFqSt75PznY+WV/Yqg2/cNX+UXaLcLWwnIQeKrjeCD+YxvHDpZUowaOOjcxnw1opMUNr1zcQM7XLd3L7ipVzDxKbp82tTURN/upbDtMPiqSn35AniFdfvH5TtvinfzWfzLzAdOi55f2hlmMHaEH+NsuZtIbcludmiLTaTb00Dqio4Jsp4g+gkLMUAQDcSETVduICGQH/42jaHevdtlaGjT+rM9OfWfcxPkn/5tqMutdsOjQ22HvhrawZsL70KyTRSaYWZ6fl54Ezq2MYam2PUgqUC7Qp/bMS6xKrXqp2LOjeHEgdT+XHfMrMk2KNwto22QPaIuQpEXcudaqIPU/mxXwmwotBIAEMh+LX6KlIs7jf8LWv2F7/fGRfie9783HpzMLPpLaCQIfjHO6wyzP3EEEPR5kdchg8UroI6XDggUDxUvNOL7KolhOypR9/DBnwph2QtIxQeo9C1A7YgSDFnkFhqHMEVBZxYaxQcY02m/o3EYrunUrqyDT5+yNs2qTqnXrFGTPn71+tj1KGvWoVdIpw6dJOw6tamh1OvRq1mnDnRKUkoKisWIbmm6JT05Az87w0EDdtefO3TqMqznlZpOSZ4yumSH1O9z4SNRPTq1qFfVh86mX58mnXrA5Wsq4HRBX09GplEz+75+FVJVndrJwqGyF0sBFMk7qKcEQvNN/J/fWAcAAAA=') format('woff2');}
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+.t-main { fill: #1E0B0C; }
+.t-muted { fill: #7A5E5A; }
+.t-accent { fill: #E1141A; }
+.t-peak { fill: #9A0B10; }
+.tile-flip { transform-box: fill-box; transform-origin: center; }
+.sq-pop { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes pcard0{0%,0%{opacity:0;transform:translateY(6px)}12%,89%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(4px)}}
+.pc0{animation:pcard0 12s ease-out infinite;}
+@keyframes pd0_0{0%,0%{opacity:0.2;transform:scale(.6)}8%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd0_0{animation:pd0_0 12s ease-out infinite;}
+@keyframes pd0_1{0%,2.5%{opacity:0.2;transform:scale(.6)}10.5%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd0_1{animation:pd0_1 12s ease-out infinite;}
+@keyframes pd0_2{0%,5%{opacity:0.2;transform:scale(.6)}13%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd0_2{animation:pd0_2 12s ease-out infinite;}
+@keyframes pd0_3{0%,7.5%{opacity:0.2;transform:scale(.6)}15.5%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0.2;transform:scale(.6)}}.pd0_3{animation:pd0_3 12s ease-out infinite;}
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+]]></style>
+<rect x="0.5" y="0.5" width="629" height="195" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+
+  <g class="pc0">
+    <rect x="30" y="29" width="12" height="12" rx="3" fill="#E1141A"/>
+    <text x="50" y="40" font-size="17" font-weight="700" class="t-main">ASCEND</text>
+
+    <circle cx="513" cy="35" r="5" fill="#3178C6"/>
+    <text x="600" y="39" font-size="12.5" font-weight="400" text-anchor="end" class="t-muted">TypeScript</text>
+
+    <line x1="30" y1="58" x2="600" y2="58" stroke="#EAD3CC" stroke-width="1"/>
+
+    <text x="30" y="88" font-size="13.8" font-weight="400" class="t-main">Full-stack TypeScript web app built with Next.js,</text>
+<text x="30" y="112" font-size="13.8" font-weight="400" class="t-main">Tailwind CSS, and Prisma.</text>
+
+    <g>
+      <rect x="30" y="152" width="73.8" height="25" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="66.9" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">Next.js</text>
+      <rect x="111.8" y="152" width="66.4" height="25" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="145" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">Prisma</text>
+      <rect x="186.2" y="152" width="96" height="25" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="234.2" y="168.5" font-size="11.5" font-weight="400" text-anchor="middle" class="t-muted">Full Stack</text></g>
+    <rect class="sq-pop pd0_0" x="570" y="170" width="7" height="7" rx="1.8" fill="#F7C6BF"/><rect class="sq-pop pd0_1" x="580" y="170" width="7" height="7" rx="1.8" fill="#F08A80"/><rect class="sq-pop pd0_2" x="590" y="170" width="7" height="7" rx="1.8" fill="#E1141A"/><rect class="sq-pop pd0_3" x="600" y="170" width="7" height="7" rx="1.8" fill="#9A0B10"/>
+  </g>
+
+</svg>
